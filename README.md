@@ -1,4 +1,4 @@
-# k201 — Linux config tool for the Instant IST83025B macro pad
+# k201 — Linux config tool for Instant IST83025B/K201 macro pads
 
 Configure an **Instant Microelectronics IST83025B** USB macro keypad (USB ID
 `30fa:2350`, "INSTANT USB Keyboard") on Linux — key remapping, RGB backlight,
@@ -91,3 +91,5 @@ the first 32 bytes can break USB enumeration — keep the external backup.
   (separate regions not yet located).
 - A marginal USB connector can cause intermittent enumeration ("dead keys");
   reseat the plug / try another port if the pad doesn't appear.
+
+Manufacturer product page: https://instant-sys.com/product/82/detail/41
