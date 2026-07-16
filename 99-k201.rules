@@ -1,0 +1,7 @@
+# Instant IST83025B macro pad (K201) — let the logged-in user access its hidraw
+# node without root, so k201.py needs no sudo.
+# Install:
+#   sudo cp 99-k201.rules /etc/udev/rules.d/
+#   sudo udevadm control --reload-rules && sudo udevadm trigger
+# then replug the pad.
+KERNEL=="hidraw*", SUBSYSTEM=="hidraw", ATTRS{idVendor}=="30fa", ATTRS{idProduct}=="2350", MODE="0660", TAG+="uaccess"
